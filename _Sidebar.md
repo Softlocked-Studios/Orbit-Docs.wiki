@@ -3,7 +3,7 @@
 
 ### Objects
 - [Standard Types](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/Standard-Types)  
-- [List](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/List)  
+- [List](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/Lists)  
 - [Map](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/Maps)  
 - [Player](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/Player)  
 
