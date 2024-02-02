@@ -1,4 +1,6 @@
 # Navigation
+[Home](https://github.com/Softlocked-Studios/Orbit-Docs/wiki)  
+
 ### Objects
 - [Standard Types](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/Standard-Types)  
 - [List](https://github.com/Softlocked-Studios/Orbit-Docs/wiki/List)  
