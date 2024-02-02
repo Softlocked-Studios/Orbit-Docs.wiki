@@ -5,15 +5,14 @@ Note that these aren't literal radio waves, as these signals are broadcasted thr
 
 The frequencies range between 1 and 12782. Only the computers at the same frequency can communicate with each other.
 
-## Setting the frequency
+## Setting the frequency band
 You can use the `radio.setFrequencyBand` function to set the frequency band of the radio.
-
 
 ```c
 void radio.setFrequencyBand(int frequency);
 ```
 
-### Getting the currently used frequency band
+## Getting the current frequency band
 You can use the `radio.getFrequencyBand` function to get the frequency band of the radio.
 
 ```c
