@@ -72,7 +72,16 @@ void mapdisplay.fromUrl(string url);
 ```
 > Draws an image from the specified URL on the map display.
 
-> Keep in mind that drawing an image from a URL is really slow as it requires downloading the image and converting it to map colors.
+> Keep in mind that drawing an image from a URL is really slow as it requires downloading the image.
+
+## Drawing from Base64
+Besides drawing from a URL, you can also draw an image from a base64 string. This is useful if you want to transfer images asynchronously.
+
+```c
+void mapdisplay.fromBase64(string base64);
+```
+
+> Draws an image from the specified base64 string on the map display.
 
 ## Colors
 The map display uses all Minecraft map colors to display images. Use the following table to find them.
