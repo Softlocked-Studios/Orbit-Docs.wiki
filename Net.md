@@ -35,7 +35,7 @@ net.asyncGet("https://example.com", onContentReceived);
 You can use the `net.post` function to send data to a server. This function sends a `POST` request to the specified URL with the specified data and returns the content of the response.
 
 ```c
-void net.post(string url, var data);
+void net.post(string url, var data)
 ```
 
 ### Example
