@@ -12,7 +12,7 @@ A map display can be created using `mapdisplay.create()` function.
 This is required to be called before using any other map display functions.
 
 ```c
-mapdisplay.create();
+mapdisplay.create()
 ```
 
 ## Drawing
@@ -20,27 +20,27 @@ There are several functions that allow you to draw on the map display.
 
 ### mapdisplay.poke
 ```c
-void mapdisplay.poke(int x, int y, int color);
+void mapdisplay.poke(int x, int y, int color)
 ```
 
 > Draws a single pixel on the map display.
 
 ### mapdisplay.rect
 ```c
-void mapdisplay.rect(int x1, int y1, int x2, int y2, int color);
+void mapdisplay.rect(int x1, int y1, int x2, int y2, int color)
 ```
 
 > Draws a rectangle on the map display with the top left corner at `(x1, y1)` and the bottom right corner at `(x2, y2)`.
 
 ### mapdisplay.line
 ```c
-void mapdisplay.line(int x1, int y1, int x2, int y2, int color);
+void mapdisplay.line(int x1, int y1, int x2, int y2, int color)
 ```
 > Draws a line on the map display from `(x1, y1)` to `(x2, y2)`.
 
 ### mapdisplay.fill
 ```c
-void mapdisplay.fill(int color);
+void mapdisplay.fill(int color)
 ```
 > Fills the entire map display with the specified color.
 
@@ -48,7 +48,7 @@ void mapdisplay.fill(int color);
 After drawing on the map display, to show the changes on the map, you need to call the `mapdisplay.render()` function.
 
 ```c
-void mapdisplay.render();
+void mapdisplay.render()
 ```
 
 > Renders the map display to the client.
@@ -59,7 +59,7 @@ void mapdisplay.render();
 If you want to close the map display, you can use the `mapdisplay.stop()` function.
 
 ```c
-void mapdisplay.stop();
+void mapdisplay.stop()
 ```
 
 > Stops the map display and removes the map from the client.
@@ -68,7 +68,7 @@ void mapdisplay.stop();
 You can draw an image from a URL. This is done by using the `mapdisplay.fromUrl()` function.
 
 ```c
-void mapdisplay.fromUrl(string url);
+void mapdisplay.fromUrl(string url)
 ```
 > Draws an image from the specified URL on the map display.
 
@@ -78,7 +78,7 @@ void mapdisplay.fromUrl(string url);
 Besides drawing from a URL, you can also draw an image from a base64 string. This is useful if you want to transfer images asynchronously.
 
 ```c
-void mapdisplay.fromBase64(string base64);
+void mapdisplay.fromBase64(string base64)
 ```
 
 > Draws an image from the specified base64 string on the map display.
