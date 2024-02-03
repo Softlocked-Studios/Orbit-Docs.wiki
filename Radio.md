@@ -9,14 +9,14 @@ The frequencies range between 1 and 12782. Only the computers at the same freque
 You can use the `radio.setFrequencyBand` function to set the frequency band of the radio.
 
 ```c
-void radio.setFrequencyBand(int frequency);
+void radio.setFrequencyBand(int frequency)
 ```
 
 ## Getting the current frequency band
 You can use the `radio.getFrequencyBand` function to get the frequency band of the radio.
 
 ```c
-int radio.getFrequencyBand();
+int radio.getFrequencyBand()
 ```
 
 ## Sending data
@@ -26,7 +26,7 @@ This function sends the specified data to all the computers in the same frequenc
 Any type of variable can be sent.
 
 ```c
-void radio.sendData(var data);
+void radio.sendData(var data)
 ```
 
 ### Example
@@ -45,11 +45,11 @@ You can use the `radio.receiveData` function to receive data from other computer
 This function will stop the execution of the program until data is received or until the timeout is reached.
 
 ```c
-var radio.receiveData();
+var radio.receiveData()
 ```
 
 ```c
-var radio.receiveData(int timeout);
+var radio.receiveData(int timeout)
 ```
 
 ### Non-blocking
@@ -58,7 +58,7 @@ You can use the `radio.registerDataListener` function to register a function tha
 Keep in mind that only one asynchronous thread can be running at a time, so there may be lost data if too many messages are sent at once.
 
 ```c
-void radio.registerDataListener(function callback);
+void radio.registerDataListener(function callback)
 ```
 
 ### Example
