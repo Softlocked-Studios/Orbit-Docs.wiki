@@ -455,21 +455,21 @@ Keep in mind that sounds are only usable in-game, so they won't work in JavaLib.
 
 The usable sounds can be found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html).
 
-## speaker.sound
+### speaker.sound
 ```c
 void speaker.sound(string sound, float volume)
 ```
 
 > Plays the specified sound at the specified volume.
 
-## speaker.sound
+### speaker.sound
 ```c
 void speaker.sound(string sound, float volume, float pitch)
 ```
 
 > Plays the specified sound at the specified volume and pitch. Pitch is a float value between 0.5 and 2.0.
 
-## speaker.broadcast
+### speaker.broadcast
 ```c
 void speaker.broadcast(string mode, string message)
 ```
