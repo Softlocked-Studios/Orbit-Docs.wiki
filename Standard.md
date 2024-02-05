@@ -101,6 +101,31 @@ void system.setEnv(string name, string value)
 
 > Keep in mind that environment variables can only be set using controllers, This is because computers and laptops don't remove the disk when running a program.
 
+### system.unlockRCE
+```c
+void system.unlockRCE()
+```
+
+> Unlocks the RCE (Remote Code Execution) feature.
+
+> This feature allows you to run code on this computer from another computer. RCE is disabled by default.
+
+### system.lockRCE
+```c
+void system.lockRCE()
+```
+
+> Locks the RCE (Remote Code Execution) feature.
+
+### system.disableDebug
+```c
+void system.disableDebug()
+```
+
+> Disables disk debugging. This will prevent the code of the program from being publicly accessible. Enabling this feature is recommended for sensitive and private programs.
+
+> Environment variables can however still be accessed, even when debugging is disabled.
+
 ## Collection
 The `collection` library provides functions which can operate on both maps and lists.
 
